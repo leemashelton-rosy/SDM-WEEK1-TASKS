@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family:Arial,sans-serif;
+  background-color: whitesmoke;
+}
+aside{
+    width:200px;
+    height:200px;
+    background-color:darkslategray;
+    position:fixed;
+    padding:25px 15px;
+    top:0;
+    left:0;
+}
+#nav1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+#nav1 a {
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+#nav1 a:hover {
+  background-color: slategray;
+}
+main {
+  margin-left: 230px;
+  padding: 35px;
+  min-height: 100vh;
+}
+
+main h1 {
+  color: darkslategray;
+  margin-bottom: 25px;
+}
+
+main h2 {
+  color: slategray;
+  margin-bottom: 10px;
+}
+
+main h4 {
+  color:lightslategray;
+  font-weight: normal;
+}
+
+/* Dashboard cards */
+section {
+  display: flex;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.card1, .card2, .card3 {
+  background-color: white;
+  padding: 25px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 8px lightgray;
+}
+
+.card1 h4, .card2 h4, .card3 h4 {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.card1 h2 {
+  color: royalblue;
+}
+
+.card2 h2 {
+  color: seagreen;
+}
+
+.card3 h2 {
+  color: darkorange;
+}
