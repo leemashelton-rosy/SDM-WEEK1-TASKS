@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <link rel="stylesheet" href="style.css">
+        <title>Landing Page</title>
+    </head>
+    <body>
+        <header>
+            <nav id="nav1">
+                <h2>Travel Go</h2>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+                <button type="button" onclick="location.href='#contact'" >Sign Up</button>
+            </nav>
+        </header>
+        <section id="home">
+            <div id="content1">
+            <h2>Explore the World!!</h2><br>
+            <p>Travel Go is a travel website that helps users explore new destinations, discover exciting places, 
+             and plan their trips easily. It provides information about popular tourist attractions, hotels,
+            transportation, and travel packages, making every journey comfortable, enjoyable, and memorable</p><br>
+            <button type="button" onclick="location.href='#destination'">Explore Now</button>
+            </div>
+            <div id="content2">
+                <img src="images/img5_travel.jpg" alt="Travel Places">
+            </div>
+        </section>
+        <section id="destination">
+            <h2>Popular Destinations</h2>
+            <div id="destination-grid">
+            <div class="popular">
+<img src="images/img1_travel.jpg" alt="Kerala Backwaters">                <h3>Kerala, India : Backwaters and houseboat</h3>
+                <button type="button" onclick="location.href='#contact'">Explore Now</button>
+            </div>
+            <div class="popular">
+<img src="images/img2_travel.jpg" alt="Tibet Monastery">                <h3>Tibet, China : Tibetan Buddhist monastery gate with prayer flags</h3>
+                <button type="button" onclick="location.href='#contact'">Explore Now</button>
+            </div>
+            <div class="popular">
+<img src="images/img3_travel.jpg" alt="Canadian Rockies">                 <h3>Canadian Rockies, Canada : Beautiful mountain lake</h3>
+                 <button type="button" onclick="location.href='#contact'">Explore Now</button>
+            </div>
+            </div>
+        </section>
+        <section id="services">
+            <h2>Our Services</h2>
+            <div id="service-grid">
+                <div class="service-card">
+                    <h3>✈️ Flight Booking</h3>
+                    <p>Book your flights easily at affordable prices.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🏨 Hotel Booking</h3>
+                    <p>Book your Rooms easily at affordable prices.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🌍 Tour Packages</h3>
+                    <p>Book your Tour Packages easily at affordable prices.</p>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <div id="about1">
+            <h2>About Travel Go</h2>
+            <p>Travel Go is a user-friendly travel website designed to help people explore beautiful destinations around the world. It provides information about popular tourist places, travel packages, hotels, and exciting activities. Our goal is to make travel planning simple, affordable, and enjoyable while helping travelers create unforgettable memories</p>
+            </div>
+            <div id="about2">
+            <img src="images/img7_travel.jpg" alt="Eiffel Tower">            </div>
+        </section>
+        <section id="contact">
+
+    <h2>Contact Us</h2>
+    <p>Have questions? Get in touch with us!</p>
+
+    <form id="contact-form">
+        <input type="text" placeholder="Enter your name" required><br>
+
+        <input type="email" placeholder="Enter your email" required><br>
+
+        <textarea placeholder="Enter your message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<footer id="footer">
+    <h3>Travel Go</h3>
+    <p>Explore the world and make unforgettable memories.</p>
+
+    <div id="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p id="copyright">&copy 2026 Travel Go. All Rights Reserved.</p>
+</footer>
+    <script>
+    document.getElementById("contact-form").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        alert("Thank you! Your message has been submitted successfully.");
+
+        this.reset();
+    });
+</script>
+    </body>
+</html>

@@ -1,0 +1,222 @@
+* {
+    box-sizing: border-box;
+}
+#nav1{
+    background-color: blanchedalmond;
+    padding:25px;
+    margin:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+}
+#nav1 a{
+    text-decoration:none;
+    color:black;
+    font-size:16px;
+    font-family: sans-serif;
+}
+#logo{
+    font-weight:bold;
+    font-size: 24px;
+}
+#nav1 button{
+    padding:10px;
+    border:none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+#home{
+    font-size: 17px;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px;
+    display:flex;
+}
+#home img {
+    width: 45%;
+    border-radius: 10px;
+}
+
+#home button {
+    padding: 12px 20px;
+    background-color: darkorange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#content2 img{
+    width:100%;
+    border-radius: 15px;
+    
+}
+#destination{
+    padding: 20px;
+    text-align: center;
+}
+#destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+.popular img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.popular {
+    padding: 10px;
+}
+#services {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.service-card {
+    background-color: blanchedalmond;
+    padding: 25px;
+    border-radius: 10px;
+}
+#about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+#about1 {
+    width: 70%;
+    height:70%;
+}
+
+#about2 {
+    width: 30%;
+}
+
+#about2 img {
+    width: 100%;
+    border-radius: 10px;
+}
+#contact {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact input,
+#contact textarea {
+    padding: 12px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#contact button {
+    padding: 12px;
+    background-color: darkorange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#footer {
+    background-color: blanchedalmond;
+    padding: 30px;
+    text-align: center;
+}
+
+#footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px;
+}
+
+#footer-links a {
+    text-decoration: none;
+    color: black;
+}
+
+#copyright {
+    font-size: 14px;
+    margin-top: 20px;
+}
+@media screen and (max-width: 768px) {
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #content1,
+    #content2 {
+        width: 100%;
+    }
+
+    #destination-grid,
+    #service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #about {
+    flex-direction: column;
+    text-align: center;
+}
+
+#about1,
+#about2 {
+    width: 100%;
+}
+}
+
+
+@media screen and (max-width: 480px) {
+
+    #nav1 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #home {
+        flex-direction: column;
+    }
+
+    #destination-grid,
+    #service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #footer-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+    #about {
+    padding: 20px;
+}
+
+#about2 img {
+    width: 100%;
+}
+}
