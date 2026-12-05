@@ -1,7 +1,6 @@
-
 import { useState, useEffect } from "react";
-import TodoForm from "./components/TodoForm";
-import TodoList from "./components/TodoList";
+import TodoForm from "./TodoForm.jsx";
+import TodoList from "./TodoList.jsx";
 import "./App.css";
 
 function App() {
@@ -41,14 +40,8 @@ function App() {
     }
 
     const filteredTasks = tasks.filter((task) => {
-        if (filter === "active") {
-            return !task.completed;
-        }
-
-        if (filter === "completed") {
-            return task.completed;
-        }
-
+        if (filter === "active") return !task.completed;
+        if (filter === "completed") return task.completed;
         return true;
     });
 
@@ -60,22 +53,12 @@ function App() {
             <TodoForm addTask={addTask} />
 
             <div className="filters">
-                <button onClick={() => setFilter("all")}>
-                    All
-                </button>
-
-                <button onClick={() => setFilter("active")}>
-                    Active
-                </button>
-
-                <button onClick={() => setFilter("completed")}>
-                    Completed
-                </button>
+                <button onClick={() => setFilter("all")}>All</button>
+                <button onClick={() => setFilter("active")}>Active</button>
+                <button onClick={() => setFilter("completed")}>Completed</button>
             </div>
 
-            <p className="count">
-                Total Tasks: {tasks.length}
-            </p>
+            <p className="count">Total Tasks: {tasks.length}</p>
 
             <TodoList
                 tasks={filteredTasks}

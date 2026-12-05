@@ -1,5 +1,4 @@
-
-import TodoItem from "./TodoItem";
+import TodoItem from "./TodoItem.jsx";
 
 function TodoList({ tasks, deleteTask, toggleTask }) {
     return (
