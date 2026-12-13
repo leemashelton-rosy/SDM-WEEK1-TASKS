@@ -1,0 +1,78 @@
+
+{
+  "info": {
+    "name": "Week 4 - Student Management API",
+    "description": "Student Management REST API using Node.js and Express. Includes five CRUD endpoints.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET - All Students",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/students"
+      }
+    },
+    {
+      "name": "GET - Student by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/students/1"
+      }
+    },
+    {
+      "name": "POST - Add Student",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Leema\",\n  \"course\": \"BCA\",\n  \"age\": 21\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:3000/students"
+      }
+    },
+    {
+      "name": "PUT - Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Leema Rosy\",\n  \"course\": \"BCA\",\n  \"age\": 22\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:3000/students/3"
+      }
+    },
+    {
+      "name": "DELETE - Delete Student",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://localhost:3000/students/3"
+      }
+    }
+  ]
+}
