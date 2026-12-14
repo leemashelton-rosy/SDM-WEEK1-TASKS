@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of Artificial Intelligence",
+    "category": "Technology",
+    "date": "December 10, 2026",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800",
+    "description": "Discover how artificial intelligence is transforming our everyday lives.",
+    "content": "Artificial Intelligence is changing the world around us. From smart assistants to healthcare and education, AI helps people work faster and solve complex problems. As technology continues to grow, AI will play an important role in our future."
+  },
+  {
+    "id": 2,
+    "title": "Simple Tips for a Healthy Lifestyle",
+    "category": "Lifestyle",
+    "date": "December 8, 2026",
+    "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800",
+    "description": "Small daily habits can make a big difference to your health.",
+    "content": "A healthy lifestyle begins with simple habits. Eat nutritious food, drink enough water, exercise regularly and get sufficient sleep. Consistency is more important than making big changes all at once."
+  },
+  {
+    "id": 3,
+    "title": "Why Learning to Code Matters",
+    "category": "Education",
+    "date": "December 5, 2026",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
+    "description": "Learn why programming is a valuable skill in the digital world.",
+    "content": "Programming teaches problem-solving, creativity and logical thinking. Learning languages such as JavaScript, Python and Java can open many career opportunities. Start with small projects and improve your skills through practice."
+  },
+  {
+    "id": 4,
+    "title": "Exploring Beautiful Places",
+    "category": "Travel",
+    "date": "December 2, 2026",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800",
+    "description": "Travel introduces us to new cultures and unforgettable experiences.",
+    "content": "Travelling allows us to explore different places, meet new people and understand different cultures. Even a short trip can refresh our minds and create wonderful memories."
+  },
+  {
+    "id": 5,
+    "title": "The Power of Positive Thinking",
+    "category": "Lifestyle",
+    "date": "November 28, 2026",
+    "image": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800",
+    "description": "A positive mindset can help you face everyday challenges.",
+    "content": "Positive thinking encourages us to focus on opportunities instead of difficulties. It helps build confidence, motivation and a healthy approach to challenges."
+  },
+  {
+    "id": 6,
+    "title": "Technology in Modern Education",
+    "category": "Education",
+    "date": "November 25, 2026",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800",
+    "description": "Technology is making education more accessible and interactive.",
+    "content": "Modern technology has changed how students learn. Online courses, digital classrooms and educational applications allow learners to access knowledge from anywhere."
+  }
+]
